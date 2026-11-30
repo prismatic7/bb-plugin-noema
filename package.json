@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-noema",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -28,5 +28,15 @@
     "test": "node --test scripts/parse.test.mjs",
     "probe": "node scripts/probe-noema.mjs",
     "integration": "node scripts/factory.integration.mjs"
+  },
+  "keywords": [
+    "bb-plugin",
+    "memory",
+    "mcp",
+    "cortex",
+    "federation"
+  ],
+  "bbMarketplace": {
+    "category": "memory-and-context"
   }
 }

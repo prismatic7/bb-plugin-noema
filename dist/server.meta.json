@@ -3,7 +3,7 @@
   "sdkVersion": "0.6.157",
   "artifactFormatVersion": 1,
   "pluginId": "noema",
-  "pluginVersion": "0.4.1",
+  "pluginVersion": "0.4.2",
   "builtWith": {
     "bbVersion": "0.50.1",
     "pluginSdkVersion": "0.6.157"
